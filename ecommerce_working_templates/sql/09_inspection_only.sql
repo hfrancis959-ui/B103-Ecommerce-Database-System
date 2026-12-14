@@ -1,0 +1,35 @@
+USE ecommerce_db;
+
+SELECT DATABASE() AS current_database;
+
+SHOW TABLES;
+
+DESCRIBE customers;
+
+SHOW CREATE TABLE customers;
+
+SHOW TABLE STATUS;
+
+SHOW TRIGGERS;
+
+SELECT
+    TABLE_NAME,
+    COUNT(*) AS column_count
+FROM information_schema.COLUMNS
+WHERE TABLE_SCHEMA = 'ecommerce_db'
+GROUP BY TABLE_NAME
+ORDER BY TABLE_NAME;
+
+SELECT
+    TABLE_NAME,
+    CONSTRAINT_NAME,
+    CONSTRAINT_TYPE
+FROM information_schema.TABLE_CONSTRAINTS
+WHERE TABLE_SCHEMA = 'ecommerce_db'
+ORDER BY TABLE_NAME, CONSTRAINT_TYPE;
+
+SELECT
+    COUNT(*) AS total_tables
+FROM information_schema.TABLES
+WHERE TABLE_SCHEMA = 'ecommerce_db'
+AND TABLE_TYPE = 'BASE TABLE';
