@@ -12,8 +12,8 @@ The project demonstrates relational database design, normalisation, data integri
 - **School:** School of Computer Science
 - **Module:** B103 – Databases & Big Data
 - **Assessment:** Individual Project
-- **Student Name:** [Enter student name]
-- **Student ID:** [Enter student ID]
+- **Student Name:** Herold Brahmakulam Francis
+- **Student ID:** GH1055404
 
 ## 3. Project Objectives
 
