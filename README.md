@@ -172,7 +172,7 @@ The repository contains the following supporting materials:
 
 The project demonstration provides an overview of the database architecture, SQL implementation, query execution, business rules and testing procedures.
 
-**Video Demonstration URL:** [Insert YouTube or OneDrive video link]
+**Video Demonstration URL:** https://www.youtube.com/watch?v=k6QO6mv-3LE
 
 ## 14. Future Improvements
 
